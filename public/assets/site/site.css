@@ -1,0 +1,19 @@
+/* Styles for the parts that replaced WordPress plugins. Colours match the site. */
+.static-booking { margin-top: 10px; }
+.static-booking__note { margin: 0 0 12px; }
+.static-booking__btn { cursor: pointer; }
+.static-booking__alt { margin: 14px 0 0; font-size: 14px; }
+
+.static-search .page-content { max-width: 880px; margin: 60px auto 80px; padding: 0 20px; }
+.static-search__title { margin-bottom: 20px; }
+.static-search__form { display: flex; gap: 10px; margin-bottom: 30px; }
+.static-search__form input { flex: 1; padding: 10px 14px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px; }
+.static-search__form .elementor-button { border: 0; cursor: pointer; }
+.static-search__count { color: #555; }
+.static-search__hit { padding: 16px 0; border-bottom: 1px solid #eee; }
+.static-search__hit h2 { font-size: 20px; margin: 0 0 6px; }
+.static-search__hit p { margin: 0; color: #444; font-size: 15px; }
+
+.elementor-message { margin-top: 12px; font-size: 15px; width: 100%; }
+.elementor-message-success { color: #2e7d32; }
+.elementor-message-danger { color: #c62828; }

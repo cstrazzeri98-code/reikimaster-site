@@ -1,0 +1,22 @@
+# Old WordPress addresses
+/cart                  /reiki-packages/  301
+/cart/                 /reiki-packages/  301
+/checkout              /reiki-packages/  301
+/checkout/*            /reiki-packages/  301
+/my-account            /contact/         301
+/my-account/*          /contact/         301
+/sitemap_index.xml     /sitemap.xml      301
+/post-sitemap.xml      /sitemap.xml      301
+/page-sitemap.xml      /sitemap.xml      301
+/product-sitemap.xml   /sitemap.xml      301
+/category-sitemap.xml  /sitemap.xml      301
+/product_cat-sitemap.xml /sitemap.xml    301
+/author-sitemap.xml    /sitemap.xml      301
+/wp-sitemap.xml        /sitemap.xml      301
+/feed                  /blog/            301
+/feed/                 /blog/            301
+/comments/feed/        /blog/            301
+/wp-admin              /                 301
+/wp-admin/*            /                 301
+/wp-login.php          /                 301
+/shop/page/1/          /shop/            301
