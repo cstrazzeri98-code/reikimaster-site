@@ -32,3 +32,11 @@
 .static-policy__table th { background: #f3f6f9; }
 .static-policy__btn { display: inline-block; padding: 6px 14px; border: 1px solid #5f7d9c; border-radius: 3px; color: #5f7d9c; font-size: 13px; }
 @media (max-width: 600px) { .static-policy { font-size: 15px; } .static-policy__table { font-size: 14px; } }
+
+/* ------------------------------------------------ mobile text fixes */
+/* Long links (e.g. the Spotify URL on About) wrap instead of running off screen */
+.elementor-widget-text-editor a { overflow-wrap: anywhere; }
+/* About page "My Story" section had zero side padding on phones */
+@media (max-width: 767px) {
+  .elementor-309 .elementor-element-96bfd79 > .elementor-container { padding-left: 20px; padding-right: 20px; }
+}
