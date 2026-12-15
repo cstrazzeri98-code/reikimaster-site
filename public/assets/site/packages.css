@@ -1,0 +1,84 @@
+/* Reiki Packages page (/reiki-packages/) — tiered pricing cards */
+.rm-pk {
+  --rm-blue: #7fa9e3;
+  --rm-blue-dark: #4f7fc0;
+  --rm-ink: #2f3440;
+  --rm-muted: #5d6573;
+  --rm-line: #e6ebf2;
+  --rm-bronze: #b0773f;
+  --rm-silver: #7d8a99;
+  --rm-gold: #b8901c;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  color: var(--rm-ink);
+  font-family: inherit;
+}
+
+.rm-pk__hero { text-align: center; padding: 20px 0 8px; }
+.rm-pk__title { font-size: 40px; line-height: 1.15; margin: 0 0 18px; color: var(--rm-ink); font-weight: 600; }
+.rm-pk__nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.rm-pk__pill {
+  display: inline-block; padding: 8px 20px; border-radius: 999px; font-size: 15px; font-weight: 600;
+  border: 2px solid var(--rm-blue); color: var(--rm-blue-dark); text-decoration: none; transition: background .2s, color .2s;
+}
+.rm-pk__pill:hover, .rm-pk__pill:focus { background: var(--rm-blue); color: #fff; }
+.rm-pk__pill--bronze { border-color: var(--rm-bronze); color: var(--rm-bronze); }
+.rm-pk__pill--bronze:hover, .rm-pk__pill--bronze:focus { background: var(--rm-bronze); color: #fff; }
+.rm-pk__pill--silver { border-color: var(--rm-silver); color: var(--rm-silver); }
+.rm-pk__pill--silver:hover, .rm-pk__pill--silver:focus { background: var(--rm-silver); color: #fff; }
+.rm-pk__pill--gold { border-color: var(--rm-gold); color: var(--rm-gold); }
+.rm-pk__pill--gold:hover, .rm-pk__pill--gold:focus { background: var(--rm-gold); color: #fff; }
+
+.rm-pk__tier { padding-top: 48px; scroll-margin-top: 110px; }
+.rm-pk__tierhead { text-align: center; margin-bottom: 24px; }
+.rm-pk__tiertitle { font-size: 30px; line-height: 1.25; margin: 0 0 6px; color: var(--rm-ink); font-weight: 600; }
+.rm-pk__badge {
+  display: inline-block; vertical-align: middle; margin-left: 8px; padding: 4px 12px; border-radius: 999px;
+  font-size: 15px; font-weight: 600; color: #fff; background: var(--rm-blue-dark); position: relative; top: -3px;
+}
+.rm-pk__tier--bronze .rm-pk__badge { background: var(--rm-bronze); }
+.rm-pk__tier--silver .rm-pk__badge { background: var(--rm-silver); }
+.rm-pk__tier--gold .rm-pk__badge { background: var(--rm-gold); }
+.rm-pk__tiersub { margin: 0; font-size: 17px; color: var(--rm-muted); }
+
+.rm-pk__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.rm-pk__card {
+  display: flex; flex-direction: column; background: #fff; border: 1px solid var(--rm-line); border-radius: 14px;
+  overflow: hidden; box-shadow: 0 4px 18px rgba(47, 52, 64, .06); transition: transform .2s, box-shadow .2s;
+}
+.rm-pk__card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(47, 52, 64, .12); }
+.rm-pk__tier--bronze .rm-pk__card { border-top: 4px solid var(--rm-bronze); }
+.rm-pk__tier--silver .rm-pk__card { border-top: 4px solid var(--rm-silver); }
+.rm-pk__tier--gold .rm-pk__card { border-top: 4px solid var(--rm-gold); }
+.rm-pk__tier--individual .rm-pk__card { border-top: 4px solid var(--rm-blue); }
+
+.rm-pk__img { display: block; height: 150px; background: #833ca3 center / cover no-repeat; }
+.rm-pk__body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; text-align: center; }
+.rm-pk__name { font-size: 19px; line-height: 1.35; margin: 0 0 10px; font-weight: 600; }
+.rm-pk__name a { color: var(--rm-ink); text-decoration: none; }
+.rm-pk__name a:hover { color: var(--rm-blue-dark); }
+.rm-pk__price { font-size: 34px; font-weight: 700; line-height: 1; margin: 0 0 12px; color: var(--rm-blue-dark); }
+.rm-pk__tier--bronze .rm-pk__price { color: var(--rm-bronze); }
+.rm-pk__tier--silver .rm-pk__price { color: var(--rm-silver); }
+.rm-pk__tier--gold .rm-pk__price { color: var(--rm-gold); }
+.rm-pk__desc { font-size: 15px; line-height: 1.55; color: var(--rm-muted); margin: 0 0 18px; flex: 1; }
+.rm-pk__btn {
+  align-self: center; display: inline-block; padding: 11px 30px; border-radius: 999px; font-weight: 600; font-size: 15px;
+  color: #fff !important; text-decoration: none; background: linear-gradient(135deg, #8db6ec, #5f8fd2);
+  box-shadow: 0 3px 10px rgba(79, 127, 192, .3); transition: filter .2s, transform .2s;
+}
+.rm-pk__btn:hover, .rm-pk__btn:focus { filter: brightness(1.07); transform: translateY(-1px); }
+
+@media (max-width: 1024px) {
+  .rm-pk__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .rm-pk { padding: 16px 14px 48px; }
+  .rm-pk__title { font-size: 30px; }
+  .rm-pk__tiertitle { font-size: 24px; }
+  .rm-pk__badge { display: table; margin: 8px auto 0; top: 0; }
+  .rm-pk__grid { grid-template-columns: 1fr; gap: 18px; }
+  .rm-pk__img { height: 120px; }
+  .rm-pk__price { font-size: 30px; }
+}
