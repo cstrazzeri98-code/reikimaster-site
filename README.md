@@ -55,9 +55,9 @@ https://web3forms.com.
 
 1. Go to https://web3forms.com, enter **sharon@reikimaster.ca**, and get the access key
    from the email.
-2. In `public/assets/site/site.js`, replace `YOUR_WEB3FORMS_ACCESS_KEY` with that key.
+2. In `public/assets/site/site.js`, set `WEB3FORMS_ACCESS_KEY` to that key.
 
-Until then, sending the form shows a message asking people to email or call instead.
+✅ Done 2026-12-15: the key from Sharon's Web3Forms "Contact me" form is in place.
 
 ### 2. Calendly events for each service
 "Book Now" on each `/book-service/...` page opens Calendly in a pop-up. Reiki

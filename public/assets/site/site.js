@@ -4,7 +4,7 @@
   // Free access key from https://web3forms.com (enter sharon@reikimaster.ca there;
   // the key arrives by email). Messages from the contact and newsletter forms are
   // then emailed to that address.
-  var WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
+  var WEB3FORMS_ACCESS_KEY = "746ad8cb-3adf-4b4d-a0ec-321089193a10";
 
   /* ------------------------------------------------------------ booking */
   var links = window.BOOKING_LINKS || {};
