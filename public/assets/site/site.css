@@ -17,3 +17,18 @@
 .elementor-message { margin-top: 12px; font-size: 15px; width: 100%; }
 .elementor-message-success { color: #2e7d32; }
 .elementor-message-danger { color: #c62828; }
+
+/* ------------------------------------------------ policy pages */
+.static-policy { max-width: 860px; margin: 0 auto; padding: 8px 0 40px; font-size: 16px; line-height: 1.65; color: #333; text-align: left; }
+.static-policy__updated { color: #777; font-size: 14px; margin-bottom: 20px; }
+.static-policy h2 { font-size: 22px; margin: 32px 0 10px; color: #2b2b2b; line-height: 1.3; }
+.static-policy h3 { font-size: 18px; margin: 20px 0 8px; color: #2b2b2b; }
+.static-policy p { margin: 0 0 14px; }
+.static-policy ul { margin: 0 0 16px 22px; padding: 0; }
+.static-policy li { margin-bottom: 6px; }
+.static-policy a { color: #5f7d9c; text-decoration: underline; }
+.static-policy__table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 15px; }
+.static-policy__table th, .static-policy__table td { border: 1px solid #dde3ea; padding: 10px 12px; vertical-align: top; text-align: left; }
+.static-policy__table th { background: #f3f6f9; }
+.static-policy__btn { display: inline-block; padding: 6px 14px; border: 1px solid #5f7d9c; border-radius: 3px; color: #5f7d9c; font-size: 13px; }
+@media (max-width: 600px) { .static-policy { font-size: 15px; } .static-policy__table { font-size: 14px; } }

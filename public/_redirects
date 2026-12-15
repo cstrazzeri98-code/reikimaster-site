@@ -20,3 +20,17 @@
 /wp-admin/*            /                 301
 /wp-login.php          /                 301
 /shop/page/1/          /shop/            301
+
+# Policy pages (common addresses)
+/privacy                 /privacy-policy/  301
+/privacy/                /privacy-policy/  301
+/privacy-notice/         /privacy-policy/  301
+/terms-of-use/           /terms/           301
+/terms-and-conditions/   /terms/           301
+/terms-of-service/       /terms/           301
+/cookies/                /cookie-policy/   301
+/cookie-notice/          /cookie-policy/   301
+/do-not-sell-my-info     /do-not-sell/     301
+/do-not-sell-my-info/    /do-not-sell/     301
+/do-not-sell-my-personal-information/  /do-not-sell/  301
+/do-not-sell-or-share/   /do-not-sell/     301

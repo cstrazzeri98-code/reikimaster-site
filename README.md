@@ -82,9 +82,15 @@ To add one: in Calendly, create the event type, turn on **Collect payments**
 | Yoast sitemaps | One `sitemap.xml` (old sitemap addresses redirect to it) |
 | WordPress internals (wp-json, xmlrpc, feeds, admin) | Removed |
 
-Kept as before: Google Ads tag (AW-766392117), Termly cookie banner and policy
-pages, Calendly discovery-call links, the gift-certificate email link, and all text,
-images and links.
+Kept as before: Google Ads tag (AW-766392117), Calendly discovery-call links, the
+gift-certificate email link, and all text, images and links.
+
+Policy pages: the old Termly cookie banner and policy embeds stopped working (Termly
+returns "410 Gone" for this site), so they were removed on 2026-12-15. The Privacy
+Policy, Terms, Cookie Policy and Do Not Sell pages (`/privacy-policy/`, `/terms/`,
+`/cookie-policy/`, `/do-not-sell/`) are now plain HTML inside each page's
+`<div class="static-policy">`. Update them there if a service is added or removed
+(for example a new analytics tool).
 
 ## Editing content
 
